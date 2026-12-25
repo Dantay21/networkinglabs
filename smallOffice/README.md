@@ -24,6 +24,7 @@ SW2
 Both switches have the domain smallOffice.com, a local admin account and an enable secret. The VTY lines use login local and transport input ssh.
 
 username "admin" secret "Admin1"
+
 password for executable privilege is "entry"  
 
   
