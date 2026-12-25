@@ -46,4 +46,5 @@ An issue I ran into
 
 After enabling DHCP snooping, the PCs stopped getting IP addresses and the DHCP snooping binding table was empty.
 I found that disabling Option 82 insertion on both switches using no ip dhcp snooping information option resolved the issue without having to disable DHCP snooping.
+
 I kept the scope of this lab small so I could focus on switching, IP addressing, security and troubleshooting.
