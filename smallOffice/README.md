@@ -14,7 +14,8 @@ I used a trunk between the router and SW1 because traffic from all three VLANs n
 - Fa0/1–2: VLAN 10.
 - Fa0/3–4: VLAN 20.
 - All unused ports are shut down.
-  SW2
+  
+SW2
 - G0/1: Access port connecting to SW1 (VLAN 30).
 - Fa0/1–2: VLAN 30.
 - All unused ports are shut down.
