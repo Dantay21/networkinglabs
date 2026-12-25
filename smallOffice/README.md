@@ -18,6 +18,13 @@ I used a trunk between the router and SW1 because traffic from all three VLANs n
 - G0/1: Access port connecting to SW1 (VLAN 30).
 - Fa0/1–2: VLAN 30.
 - All unused ports are shut down.
+
+                                                          SSH
+Both switches have the domain smallOffice.com, a local admin account and an enable secret. The VTY lines use login local and transport input ssh.
+
+username "admin" secret "Admin1"
+password for executable privilege is "entry"  
+
   
                                                 IP addressing
 I used VLSM to divide the 192.168.176.0/24 network into two /27 subnets and a /29 subnet.
@@ -40,7 +47,9 @@ Each pool uses its corresponding router subinterface as the default gateway and 
 - PortFast and BPDU Guard: Enabled on all PC-facing ports.
 - Unused ports: Administratively shut down.
 
+                                                          SSH
 Both switches have the domain smallOffice.com, a local admin account and an enable secret. The VTY lines use login local and transport input ssh.
+
 
 An issue I ran into
 
